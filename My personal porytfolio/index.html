@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+    <header>
+        <div class="header_title">
+            <h2> <b>Hi 👋 there I am, <p>
+              <span id="name2">Alex Ayodeji Inawole.</span></b>
+            </p>
+            <!-- Hi there I am <span id="name2">Alex Inawole...</span> -->
+        </h2>
+        <h3> <span id="a">A</span> <span id="text"></span></h3>
+        
+        <!-- my bio -->
+     <div class="bio">
+        <span>
+            I’m a student, web developer, designer, and tech recruiter, passionate about bringing ideas to life through code and creativity. <br>
+             Skilled in HTML, CSS, JavaScript, and Tailwind CSS, I enjoy building clean, functional, and visually engaging projects. <br>
+             <p>  Currently working part-time as a tech recruiter, I also have a growing interest in connecting talent
+             with opportunities in the tech space. <br>
+              I’m driven by growth, consistency, and the goal of
+              turning skills into real-world impact and getting paid doing what I love.</p>
+             </span>
+        </p>
+        </div>
+        
+        <div class="header_button">
+           <button><b>Lets talk</b></button>
+           <button id="b"><b>Download CV</b></button>
+        </div>
+    </header>
+
+    <main>
+       <!-- these are the cards
+       <div class="main_title">
+         <h3>My skills</h3>
+      <div id="main_title_content">
+        <p class="main_HTML">
+            <h5>HTML</h5> <br>
+            <span class="main_text" id="main_HTML_text">
+                this is where my text about HTML will go to my experience with it and what i am currently doing with it.
+            </span>
+        </p>
+
+        <p class="main_CSS_p" id="">
+            <h5>CSS</h5> <br>
+            <span class="main_text" id="main_CSS_text">
+                this is where my text about CSSL will go to my experience with it and what i am currently doing with it.
+            </span>
+        </p>
+
+         <p class="main_tailwind_p" id="">
+            <h5>TailwindCSS</h5> <br>
+            <span class="main_text" id="main_tailwind_text">
+                this is where my text about Tailwind CSS will go to my experience with it and what i am currently doing with it.
+            </span>
+        </p>
+
+         <p class="main_JS_p" id="">
+            <h5>JavaScript</h5> <br>
+            <span class="main_text" id="main_JS_text">
+                this is where my text about JS will go to my experience with it and what i am currently doing with it.
+            </span>
+        </p>
+      </div>
+       </div> -->
+       <div class="main_title">
+  <h3>My skills</h3>
+
+  <div class="main_title_content">
+
+    <div class="card">
+      <h5>HTML</h5>
+      <p>
+        With solid experience in HTML, I create well-structured and semantic layouts 
+        that form the backbone of every project I build. I prioritize accessibility,
+         best practices, and clean code to ensure high-quality web experiences.
+      </p>
+    </div>
+
+    <div class="card">
+      <h5>CSS</h5>
+      <p>
+        With strong CSS skills, I build responsive and visually polished interfaces 
+        using modern layout techniques like Flexbox and Grid. I prioritize clean design, 
+        consistency, and a smooth user experience across all devices.
+      </p>
+    </div>
+
+    <div class="card">
+      <h5>TailwindCSS</h5>
+      <p>
+        With Tailwind CSS, I build fast, responsive, and highly customizable user interfaces using a utility-first 
+        workflow. I focus on writing clean, reusable styles while maintaining design consistency across projects.
+      </p>
+    </div>
+
+    <div class="card">
+      <h5>JavaScript</h5>
+      <p>
+       With JavaScript, I develop interactive and dynamic features that bring web applications to life. I’m continuously
+        learning and improving by building real-world projects and deepening my understanding of core concepts.
+      </p>
+    </div>
+
+  </div>
+</div>
+       <!-- THIS IS MY PROJECCT SECTION -->
+
+       <div>
+        <h2>My projects</h2>
+
+        <p class="projects" id="projects_countdown">
+           <h5>
+             Clock countdown
+           </h5>
+           <p>
+            THIS IS WHERE THE DISCRIPTION OF THE TIMER WILL GO
+           </p>
+           <button>Run</button>
+        </p>
+
+         <p class="projects" id="projects_landingPage">
+           <h5>
+             Landing Page
+           </h5>
+           <p>
+            THIS IS WHERE THE DISCRIPTION OF THE Page WILL GO
+           </p>
+           <button>Run</button>
+        </p>
+
+         <p class="projects" id="projects_countdown">
+           <h5>
+             Clock countdown
+           </h5>
+           <p>
+            THIS IS WHERE THE DISCRIPTION OF THE TIMER WILL GO
+           </p>
+           <button>Run</button>
+        </p>
+
+        <p class="projects" id="basic_calculator_app_countdown">
+           <h5>
+             Weather App
+           </h5>
+           <p>
+            THIS IS WHERE THE DISCRIPTION OF THE Calculator App WILL GO
+           </p>
+           <button>Run</button>
+        </p>
+        
+       </div>
+
+       <div class="contact_me">
+          
+        <h2 class="contact_text" id="">My Contact</h2>
+
+        <p class="contact" id="contact_email">
+           <!-- I THINK THIS SHOULD JUUT BE ICONS -->
+        </p>
+
+        <p class="contact" id="github_email">
+           <!-- I THINK THIS SHOULD JUUT BE ICONS -->
+        </p>
+
+        <p class="contact" id="linkedin_email">
+           <!-- I THINK THIS SHOULD JUUT BE ICONS -->
+        </p>
+       </div>
+
+       <div class="resume">
+        <button>
+            Download my resume
+        </button>
+       </div>
+
+    </main>
+
+    <footer>
+        <script>
+const roles = ["Web Developer", "Recruiter", "Student"];
+let index = 0;
+let charIndex = 0;
+let currentText = "";
+let isDeleting = false;
+
+function typeEffect() {
+  const fullText = roles[index];
+
+  if (isDeleting) {
+    currentText = fullText.substring(0, charIndex--);
+  } else {
+    currentText = fullText.substring(0, charIndex++);
+  }
+
+  document.getElementById("text").textContent = currentText;
+
+  let speed = isDeleting ? 50 : 100;
+
+  if (!isDeleting && charIndex === fullText.length) {
+    speed = 1500; // pause at full word
+    isDeleting = true;
+  } else if (isDeleting && charIndex === 0) {
+    isDeleting = false;
+    index = (index + 1) % roles.length;
+    speed = 500;
+  }
+
+  setTimeout(typeEffect, speed);
+}
+
+typeEffect();
+
+document.getElementById("download-btn").addEventListener("click", () => {
+    alert("Downloading CV...");
+});
+</script>
+    </footer>
+</body>
+</html>
